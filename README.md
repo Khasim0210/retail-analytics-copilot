@@ -10,11 +10,16 @@ An industry-style analytics chatbot for retail demand forecasting and anomaly de
 - Chat-based analytics (forecast, anomalies, averages)
 
 ## 🧠 Tech Stack
-- Python
-- Pandas / NumPy
-- Matplotlib
-- Streamlit
-- Parquet (enterprise data format)
+Python
+Pandas / NumPy
+Matplotlib
+Streamlit
+Parquet (enterprise data format)
+Large-scale time-series analytics
+Forecast evaluation (MAE)
+Statistical anomaly detection
+Chat-based analytics systems
+Modular analytics engineering
 
 ## 📊 Data
 - Corporación Favorita Grocery Sales dataset (Kaggle)
